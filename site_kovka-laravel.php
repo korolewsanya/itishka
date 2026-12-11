@@ -26,13 +26,11 @@
                 Выполнен на фреймфорке <strong>LARAVEL</strong>. 
                 Стек: HTML5, PHP 8.4, Laravel 13, Livewire 4, MySQL, Tailwind CSS, Alpine.js, Vite.
             </p>
-            <p class="tech-stack">
-                Проект придуман, спроектирован и реализован полностью самостоятельно: от идеи до деплоя и публикации мобильного приложения.
-                <br>
-                Изображения для каталога также созданы самостоятельно — отрисовка и монтаж в графических редакторах.
+             <p class="description-text">
+                Проект разработан, спроектирован и реализован полностью самостоятельно: от идеи до размещения на хостинге и публикации мобильного приложения в RuStore, включая отрисовку изображений для каталога.
             </p> 
             <div class="project-links">
-                <a href="https://example.com" target="_blank" rel="noopener">🔗 Ссылка на сайт </a>&nbsp;&nbsp;
+                <a href="https://kovka-laravel.itsanek.ru" target="_blank" rel="noopener">🔗 Ссылка на сайт </a>&nbsp;&nbsp;
                 <a href="https://github.com/korolewsanya/kovka-laravel" target="_blank" rel="noopener">💻 Ссылка на GitHub</a>
             </div>
         </section>

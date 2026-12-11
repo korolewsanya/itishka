@@ -22,13 +22,11 @@
             <p class="tech-stack">
                 Чистый PHP без фреймворков. Стек: HTML5, CSS3, PHP 8.4, MySQL, JavaScript, jQuery, AJAX.
             </p>
-            <p class="tech-stack">
-                Проект придуман, спроектирован и реализован полностью самостоятельно: от идеи до деплоя и публикации мобильного приложения.
-                <br>
-                Изображения для каталога также созданы самостоятельно — отрисовка и монтаж в графических редакторах.
-            </p>    
+            <p class="description-text">
+                Проект разработан, спроектирован и реализован полностью самостоятельно: от идеи до размещения на хостинге и публикации мобильного приложения в RuStore, включая отрисовку изображений для каталога.
+            </p>     
             <div class="project-links">
-                <a href="https://example.com" target="_blank" rel="noopener">Демо: site.kovka.ru</a>&nbsp;&nbsp;
+                <a href="https://kovka.itsanek.ru" target="_blank" rel="noopener">Демо: kovka.itsanek.ru</a>&nbsp;&nbsp;
                 <a href="https://github.com/korolewsanya/kovka" target="_blank" rel="noopener">Код: github.com/korolewsanya/kovka</a>
             </div>
         </section>

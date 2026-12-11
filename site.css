@@ -61,6 +61,13 @@
         color: #ae0e26;
         text-decoration: none;
     }
+    
+    .description-text {
+        max-width: 800px;
+        margin: 0 auto;
+        text-align: center;
+        /* или left, если нужен левый край */
+    }
     /* для телефонов */
     
     @media only screen and (max-width: 480px) {
